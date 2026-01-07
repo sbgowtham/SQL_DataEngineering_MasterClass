@@ -1,8 +1,8 @@
+ ✅ Done 
 My complete SQL Masterclass Notes in Tanglish is now live! Covers 30+ topics with syntax, examples, and step-by-step explanations. 
 Perfect for both beginners and professionals to master SQL easily. Check it out here 👉 https://topmate.io/dataengineering/1697791
 
 ====================================================================================
-
 
 -- 1) Basic create
 CREATE TABLE employees (
@@ -20,7 +20,7 @@ CREATE TABLE departments (
     location  VARCHAR(100) NOT NULL
 );
 
--- 3) Create table as select
+-- 3) Create table as select ---(CTAS)
 CREATE TABLE high_paid_employees AS
 SELECT 
     employee_id, 
